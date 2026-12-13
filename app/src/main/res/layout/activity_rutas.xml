@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Barra superior -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="16dp"
+            android:background="#1D3557">
+
+            <ImageButton
+                android:id="@+id/btnVolverRutas"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:src="@drawable/ic_back"
+                android:background="@android:color/transparent"
+                android:contentDescription="Volver al inicio"
+                android:padding="13dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rutas"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+
+        <!-- Contenido -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Gestión de Rutas"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#1D3557"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Registre las rutas y sus buses"
+                android:textSize="15sp"
+                android:textColor="#6B7280"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="24dp" />
+
+
+            <!-- TARJETA RUTA -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_tarjeta"
+                android:padding="22dp"
+                android:layout_marginBottom="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nueva ruta"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textColor="#1D3557"
+                    android:layout_marginBottom="20dp" />
+
+
+                <!-- Código -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Código de ruta"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/edtCodigoRuta"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="Ej. R001"
+                    android:inputType="textCapCharacters"
+                    android:textColor="#1F2937"
+                    android:textColorHint="#8B919B"
+                    android:textSize="16sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="18dp" />
+
+
+                <!-- Origen -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Origen"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/edtOrigenRuta"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="Ej. Guayaquil"
+                    android:inputType="textCapWords"
+                    android:textColor="#1F2937"
+                    android:textColorHint="#8B919B"
+                    android:textSize="16sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="18dp" />
+
+
+                <!-- Destino -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Destino"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/edtDestinoRuta"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="Ej. Quito"
+                    android:inputType="textCapWords"
+                    android:textColor="#1F2937"
+                    android:textColorHint="#8B919B"
+                    android:textSize="16sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="18dp" />
+
+
+                <!-- Precio -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Precio base"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/edtPrecioRuta"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="Ej. 12.50"
+                    android:inputType="numberDecimal"
+                    android:textColor="#1F2937"
+                    android:textColorHint="#8B919B"
+                    android:textSize="16sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="18dp" />
+
+
+                <!-- Paradas -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Paradas intermedias"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/edtParadasRuta"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="Ej. Daule, Santo Domingo"
+                    android:inputType="textCapWords"
+                    android:textColor="#1F2937"
+                    android:textColorHint="#8B919B"
+                    android:textSize="15sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp" />
+
+            </LinearLayout>
+
+
+            <!-- TARJETA BUS -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_tarjeta"
+                android:padding="22dp"
+                android:layout_marginBottom="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Datos del bus"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textColor="#1D3557"
+                    android:layout_marginBottom="20dp" />
+
+
+                <!-- Placa -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Placa"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/edtPlacaBus"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="Ej. GSA-1234"
+                    android:inputType="textCapCharacters"
+                    android:textColor="#1F2937"
+                    android:textColorHint="#8B919B"
+                    android:textSize="16sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="18dp" />
+
+
+                <!-- Capacidad -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Capacidad"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/edtCapacidadBus"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="Ej. 40"
+                    android:inputType="number"
+                    android:textColor="#1F2937"
+                    android:textColorHint="#8B919B"
+                    android:textSize="16sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="24dp" />
+
+
+                <Button
+                    android:id="@+id/btnGuardarRuta"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_boton_principal"
+                    android:text="Guardar ruta"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false" />
+
+            </LinearLayout>
+
+
+            <!-- TARJETA LISTADO -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_tarjeta"
+                android:padding="22dp"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rutas registradas"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textColor="#1D3557"
+                    android:layout_marginBottom="14dp" />
+
+                <TextView
+                    android:id="@+id/txtListaRutas"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Todavía no hay rutas registradas."
+                    android:textSize="15sp"
+                    android:textColor="#374151"
+                    android:lineSpacingExtra="5dp"
+                    android:padding="4dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>

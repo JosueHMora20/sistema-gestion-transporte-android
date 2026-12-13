@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Barra superior -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="16dp"
+            android:background="#1D3557">
+
+            <ImageButton
+                android:id="@+id/btnVolverBoletos"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:src="@drawable/ic_back"
+                android:background="@android:color/transparent"
+                android:contentDescription="Volver al inicio"
+                android:padding="13dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Boletos"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="8dp" />
+
+        </LinearLayout>
+
+
+        <!-- Contenido -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Venta de Boletos"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#1D3557"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="6dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Seleccione un pasajero y una ruta"
+                android:textSize="15sp"
+                android:textColor="#6B7280"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="24dp" />
+
+
+            <!-- TARJETA DE VENTA -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_tarjeta"
+                android:padding="22dp"
+                android:layout_marginBottom="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nueva venta"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textColor="#1D3557"
+                    android:layout_marginBottom="20dp" />
+
+
+                <!-- Número boleto -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Número de boleto"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="6dp" />
+
+                <EditText
+                    android:id="@+id/edtNumeroBoleto"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_input"
+                    android:hint="Ej. B001"
+                    android:inputType="textCapCharacters"
+                    android:textColor="#1F2937"
+                    android:textColorHint="#8B919B"
+                    android:textSize="16sp"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:layout_marginBottom="20dp" />
+
+
+                <!-- Pasajero -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pasajero"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="7dp" />
+
+                <Spinner
+                    android:id="@+id/spinnerPasajeros"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_spinner"
+                    android:layout_marginBottom="20dp" />
+
+
+                <!-- Ruta -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ruta"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="#1F2937"
+                    android:layout_marginBottom="7dp" />
+
+                <Spinner
+                    android:id="@+id/spinnerRutas"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_spinner"
+                    android:layout_marginBottom="22dp" />
+
+
+                <!-- Detalle -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/bg_input"
+                    android:padding="16dp"
+                    android:layout_marginBottom="22dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Detalle de la venta"
+                        android:textSize="16sp"
+                        android:textStyle="bold"
+                        android:textColor="#1D3557"
+                        android:layout_marginBottom="10dp" />
+
+                    <TextView
+                        android:id="@+id/txtDetalleVenta"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Seleccione un pasajero y una ruta."
+                        android:textSize="15sp"
+                        android:textColor="#374151"
+                        android:lineSpacingExtra="5dp" />
+
+                </LinearLayout>
+
+
+                <Button
+                    android:id="@+id/btnVenderBoleto"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/bg_boton_principal"
+                    android:text="Vender boleto"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false" />
+
+            </LinearLayout>
+
+
+            <!-- TARJETA BOLETOS VENDIDOS -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_tarjeta"
+                android:padding="22dp"
+                android:layout_marginBottom="24dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Boletos vendidos"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textColor="#1D3557"
+                    android:layout_marginBottom="14dp" />
+
+                <TextView
+                    android:id="@+id/txtListaBoletos"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Todavía no hay boletos vendidos."
+                    android:textSize="15sp"
+                    android:textColor="#374151"
+                    android:lineSpacingExtra="5dp"
+                    android:padding="4dp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
